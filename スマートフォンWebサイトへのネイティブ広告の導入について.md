@@ -107,7 +107,7 @@ CTAボタンテキストの文字列を返却します
 
 ### response.inviewDetectionIdentifier / %%INVIEW\_DETECTION\_IDENTIFIER%%
 
-ネイティブ広告が実際に閲覧される位置に表示されたかを判定(In View判定と呼びます)するために必要です。
+ネイティブ広告が実際に閲覧される位置に表示されたかを判定(In View判定と呼びます)するために必要なクラス名を返却します。
 詳しくは後述いたします。
 
 ## In View判定について
