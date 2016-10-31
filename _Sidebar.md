@@ -1,5 +1,3 @@
-[[Home]]
-
 * [AdStir](https://ja.ad-stir.com/ "AdStir")
 * [AdStirログイン](https://ja.ad-stir.com/login "AdStirログイン")
 * [AdStir Integration Guide for iOS](https://github.com/united-adstir/AdStir-Integration-Guide-iOS/ "AdStir Integration Guide for iOS")
